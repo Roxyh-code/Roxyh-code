@@ -162,7 +162,6 @@ I now bring product thinking, software engineering and analytical skills togethe
 | --- | --- |
 | **[Echoloom — Marketplace & Scene Rehearsal](https://github.com/Roxyh-code/Echoloom_marketplace)** | Hackathon extension: character discovery, publishing, public listings and interactive two-character storytelling; **Solana / Web3 integration (in progress)** — wallet authentication, on-chain payments and creator revenue sharing |
 | **[Before Bringing It Up: When and How AI Companions Should Use Memory](https://arxiv.org/abs/2610.09470)** | Research paper (arXiv preprint; submitted to CHI 2027) — context-aware memory use, user consent, prompt design and cross-model LLM evaluation |
-| **Human-centered AI Research** | Research into how conversational AI can support people living with dementia; work in progress, materials not publicly shared |
 
 **Research & applied AI experience**
 
