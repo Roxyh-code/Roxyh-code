@@ -159,7 +159,7 @@ I now bring product thinking, software engineering and analytical skills togethe
       <p>A collaborative, mobile-first development prototype that helps UAE bookkeepers review invoices, identify potential VAT issues and inspect source-linked evidence.</p>
       <p>My focus: mobile frontend and AI engineering, including structured vision extraction, OCR evidence, live scan preview, bounded tool-calling investigation and evaluation. The system separates deterministic financial checks from AI-generated explanations.</p>
       <p><sub>Next.js · React · TypeScript · Python · FastAPI · Pydantic · PostgreSQL · OpenAI API · Tesseract OCR</sub></p>
-      <p><a href="https://github.com/ibrahimMohamed124/saqr">Project & architecture</a> · <a href="https://github.com/Roxyh-code/saqr">My development fork</a></p>
+      <p><a href="https://youtu.be/723e07eN9yY"><strong>▶ Watch the Saqr demo</strong></a> · <a href="https://github.com/ibrahimMohamed124/saqr">Project & architecture</a> · <a href="https://github.com/Roxyh-code/saqr">My development fork</a></p>
       <p><sub>Development prototype; synthetic invoices only. VAT rules are provisional, not a production compliance service.</sub></p>
     </td>
   </tr>
